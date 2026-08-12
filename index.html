@@ -64,7 +64,7 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 
 /* ==========================================================
-  🔒 НЕ ЧІПАЙ — SCROLL ENGINE
+SCROLL ENGINE
 ========================================================== */
 #scroll-container {
   position: relative;
@@ -72,7 +72,7 @@ a { color: inherit; }
 }
 
 /* ==========================================================
-  🔒 НЕ ЧІПАЙ — HERO
+ HERO
 ========================================================== */
 #hero {
   position: sticky;
@@ -108,7 +108,7 @@ a { color: inherit; }
   z-index: 1;
 }
 
-/* ✏️ Nav */
+/* Nav */
 #hero-nav {
   position: absolute;
   top: 0; left: 0; right: 0;
@@ -147,8 +147,6 @@ a { color: inherit; }
   transition: color 0.2s;
 }
 .nav-links a:hover { color: #fff; }
-
-/* ✏️ [CHANGE 1] nav-cta — синій фон, білий текст */
 .nav-cta a {
   font-family: 'Manrope', sans-serif;
   font-size: 13px;
@@ -164,7 +162,7 @@ a { color: inherit; }
 .nav-cta a:hover { opacity: 0.88; transform: translateY(-1px); }
 
 /* ==========================================================
-  🔒 id="hero-content"
+  id="hero-content"
 ========================================================== */
 #hero-content {
   position: absolute;
@@ -175,7 +173,6 @@ a { color: inherit; }
   will-change: transform, opacity;
 }
 
-/* ✏️ [CHANGE 2] hero-label — badge з синім фоном */
 .hero-label {
   display: inline-block;
   background: var(--blue);
@@ -219,7 +216,6 @@ a { color: inherit; }
   flex-wrap: wrap;
 }
 
-/* ✏️ [CHANGE 1] hero кнопки — синій фон, білий текст */
 .btn-hero-primary {
   display: inline-flex;
   align-items: center;
@@ -302,7 +298,7 @@ a { color: inherit; }
 }
 
 /* ==========================================================
-  🔒 id="hero-overlay"
+id="hero-overlay"
 ========================================================== */
 #hero-overlay {
   position: absolute;
@@ -338,7 +334,7 @@ a { color: inherit; }
 }
 
 /* ==========================================================
-  🔒 id="section-2"
+id="section-2"
 ========================================================== */
 #section-2 {
   position: sticky;
@@ -355,7 +351,7 @@ a { color: inherit; }
   justify-content: center;
 }
 
-/* ✏️ Section-2 вміст */
+/* Section-2 */
 .section-2-inner {
   max-width: 880px;
   padding: 60px 48px;
@@ -459,7 +455,7 @@ a { color: inherit; }
 }
 
 /* ==========================================================
-  ЗАГАЛЬНІ СТИЛІ ПІСЛЯ SCROLL-CONTAINER
+  General styles after SCROLL-CONTAINER
 ========================================================== */
 
 /* Glass */
@@ -480,8 +476,6 @@ a { color: inherit; }
 }
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
-
-/* ✏️ [CHANGE 5] Eyebrow — золота крапка як section-tag */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -513,7 +507,6 @@ a { color: inherit; }
   }
 }
 
-/* ✏️ [CHANGE 1] Buttons — синій, білий текст */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -530,7 +523,6 @@ a { color: inherit; }
   transition: transform .25s ease, box-shadow .25s ease;
   white-space: nowrap;
 }
-/* Type 1 — blue fill (primary action) */
 .btn-primary,
 .btn-glow {
   background: var(--blue);
@@ -539,10 +531,6 @@ a { color: inherit; }
 }
 .btn-primary:hover,
 .btn-glow:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(13,153,214,0.45); }
-
-/* Type 2 — ghost (secondary action) — used via btn-hero-ghost */
-
-/* ✏️ [CHANGE 3] Fixed nav — ширина як .wrap */
 .fixed-nav {
   position: fixed;
   top: 20px; left: 0; right: 0;
@@ -617,8 +605,6 @@ a { color: inherit; }
   font-weight: 400;
 }
 .sec-head p { color: var(--ink-soft); font-size: 16.5px; max-width: 520px; }
-
-/* ✏️ [CHANGE 4] Ticker (замість trustbar) */
 .ticker-outer {
   overflow: hidden;
   background: var(--blue);
@@ -883,8 +869,6 @@ a { color: inherit; }
 .value-item { border-top: 2px solid var(--accent); padding-top: 14px; }
 .value-item h4 { font-family: 'Inter', sans-serif; font-size: 15.5px; margin-bottom: 6px; font-weight: 600; }
 .value-item p { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
-
-/* ✏️ [CHANGE 6] Stats section — окрема секція з count-up */
 .stats-section {
   background: linear-gradient(135deg, #2fa8d8 0%, #0d99d6 50%, #1488c0 100%);
   padding: 72px 0;
@@ -940,8 +924,6 @@ a { color: inherit; }
 .team-info h3 { font-family: 'Inter', sans-serif; font-size: 17px; margin-bottom: 4px; font-weight: 600; }
 .team-info .role { font-size: 13px; color: var(--moss); font-weight: 700; margin-bottom: 10px; }
 .team-info p { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
-
-/* Testimonials — 3-row staggered infinite grid */
 .testi-grid {
   display: flex;
   flex-direction: column;
@@ -1303,8 +1285,6 @@ a { color: inherit; }
 }
 .price-side h3 { font-family: 'Inter', sans-serif; font-size: 20px; color: var(--ink); margin-bottom: 12px; font-weight: 600; }
 .price-side p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 24px; }
-
-/* ✏️ [CHANGE 7] FAQ Accordion — JS-driven, max-height анімація */
 .faq-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
 .faq-col { display: flex; flex-direction: column; gap: 14px; }
 .faq-item { border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--white); overflow: hidden; }
@@ -1492,7 +1472,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
 
 /* ==========================================================
-  ✨ SHINY TEXT — headings
+SHINY TEXT — headings
 ========================================================== */
 @keyframes textShine {
   from { background-position: 200% center; }
@@ -1535,7 +1515,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
 }
 
 /* ==========================================================
-  🖱️ CUSTOM CURSOR — desktop only
+CUSTOM CURSOR — desktop only
 ========================================================== */
 @media (pointer: fine) {
   body { cursor: none; }
@@ -1795,7 +1775,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
 </div>
 
 <!-- ===========================================================
-  🔒 НЕ ЧІПАЙ — scroll-container START
+scroll-container START
 =========================================================== -->
 <div id="scroll-container">
 
@@ -1826,9 +1806,9 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
       </div>
     </nav>
 
-    <!-- ✏️ Hero content — 🔒 id="hero-content" -->
+    <!--  Hero content —  id="hero-content" -->
     <div id="hero-content">
-      <!-- ✏️ [CHANGE 2] hero-label як badge -->
+      <!--  [CHANGE 2] hero-label як badge -->
       <p class="hero-label">Boutique Dental Care · Est. 2014</p>
       <h1 class="hero-title">
         Dentistry that<br>
@@ -1850,7 +1830,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
       <div class="scroll-line"></div>
     </div>
 
-    <!-- ✏️ Overlay — 🔒 id="hero-overlay" -->
+    <!--  Overlay —  id="hero-overlay" -->
     <div id="hero-overlay">
       <p class="hero-overlay-label">Our approach</p>
       <h2 class="hero-overlay-title">
@@ -1861,7 +1841,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
     </div>
   </section>
 
-  <!-- 🔒 id="section-2" -->
+  <!--  id="section-2" -->
   <section id="section-2">
     <div class="section-2-inner">
       <span class="section-tag">Why patients choose us</span>
@@ -1898,7 +1878,7 @@ footer.lumina-footer { padding: 64px 0 32px; background: var(--bg); }
 
 </div>
 <!-- ===========================================================
-  🔒 НЕ ЧІПАЙ — scroll-container END
+scroll-container END
 =========================================================== -->
 
 
